@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "dompurify": "3.5.1",
+    "dompurify": "3.5.2",
     "postcss": "8.5.35",
     "react": "19.3.1",
     "react-dom": "19.3.1",
